@@ -1,0 +1,29 @@
+{
+  "Plain FedAvg": {
+    "zkp_proof_generation_ms_mean": 0.0,
+    "zkp_verification_ms_mean": 0.0,
+    "ot_transfer_ms_mean": 0.0,
+    "ot_wire_bytes_mean": 0.0,
+    "invalid_updates_tested": 0,
+    "invalid_updates_rejected": 0,
+    "invalid_update_rejection_rate": 0.0
+  },
+  "FedAvg + ZKP": {
+    "zkp_proof_generation_ms_mean": 17.60579866046707,
+    "zkp_verification_ms_mean": 20.267278670022883,
+    "ot_transfer_ms_mean": 0.0,
+    "ot_wire_bytes_mean": 0.0,
+    "invalid_updates_tested": 75,
+    "invalid_updates_rejected": 75,
+    "invalid_update_rejection_rate": 1.0
+  },
+  "FedAvg + ZKP + OT": {
+    "zkp_proof_generation_ms_mean": 15.936421325119833,
+    "zkp_verification_ms_mean": 19.72731466249873,
+    "ot_transfer_ms_mean": 217.9958186640094,
+    "ot_wire_bytes_mean": 1696.0,
+    "invalid_updates_tested": 75,
+    "invalid_updates_rejected": 75,
+    "invalid_update_rejection_rate": 1.0
+  }
+}
